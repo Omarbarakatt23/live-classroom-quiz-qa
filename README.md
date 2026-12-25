@@ -9,7 +9,7 @@ A real-time, stateless classroom polling, quiz, and audience Q&A web platform (i
 | Name | Student ID |
 | --- | --- |
 | Omar Barakat | `232000485` |
-| Omar Khaled | `2220000099` |
+| Omar Khaled | `222000009` |
 | Abdallah Nabil | `221003239` |
 | Khaled Aboelmaaty | `221000954` |
 
