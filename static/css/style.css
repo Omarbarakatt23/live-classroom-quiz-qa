@@ -1,0 +1,126 @@
+:root {
+  --brand-primary: #3730a3;
+  --brand-dark: #1e1b4b;
+  --brand-accent: #4f46e5;
+  --surface-bg: #f4f6fb;
+}
+
+.bg-surface {
+  background-color: var(--surface-bg);
+}
+
+.bg-brand {
+  background: linear-gradient(90deg, var(--brand-dark) 0%, var(--brand-primary) 100%);
+}
+
+.host-banner {
+  background: linear-gradient(120deg, #1e1b4b 0%, #3730a3 55%, #4f46e5 100%);
+}
+
+.hero-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  font-size: 1.75rem;
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.25);
+}
+
+.hero-icon-dark {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  box-shadow: 0 10px 24px rgba(30, 41, 59, 0.22);
+}
+
+.room-code-input {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.room-code-display {
+  letter-spacing: 0.1em;
+}
+
+.room-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.08) !important;
+}
+
+.option-btn {
+  text-align: left;
+  padding: 0.95rem 1.1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.85rem;
+  background: #ffffff;
+  color: #0f172a;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--brand-accent);
+  background: #eef2ff;
+  transform: translateY(-1px);
+}
+
+.option-key {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #e0e7ff;
+  color: var(--brand-primary);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.qa-card-pinned {
+  border-left: 4px solid #f59e0b !important;
+  background-color: #fffbeb;
+}
+
+.qa-card-answered {
+  opacity: 0.78;
+}
+
+.qa-scroll {
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+.upvote-btn {
+  min-width: 62px;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.instance-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+}
+
+.rank-pill {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.82rem;
+}

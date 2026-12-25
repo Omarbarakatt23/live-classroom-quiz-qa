@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Host Login — ClassPulse Live{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center py-5">
+  <div class="col-12 col-sm-9 col-md-6 col-lg-4">
+    <div class="card border-0 shadow-sm rounded-4">
+      <div class="card-body p-4 p-md-5">
+        <div class="text-center mb-4">
+          <div class="hero-icon hero-icon-dark mx-auto mb-3">
+            <i class="bi bi-shield-lock-fill"></i>
+          </div>
+          <h1 class="h4 fw-bold mb-1">Host Dashboard</h1>
+          <p class="text-muted small mb-0">Enter the host password to create and manage live sessions.</p>
+        </div>
+
+        <form method="post">
+          <div class="mb-3">
+            <label for="password" class="form-label fw-semibold">Host Password</label>
+            <input
+              type="password"
+              class="form-control form-control-lg"
+              id="password"
+              name="password"
+              placeholder="Enter password"
+              required
+              autofocus
+            >
+          </div>
+          <button type="submit" class="btn btn-dark btn-lg w-100 fw-semibold rounded-3">
+            <i class="bi bi-unlock me-2"></i>Sign In
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

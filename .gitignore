@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.local
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated local CSV reports (keep directory via .gitkeep)
+static/reports/*.csv
+
+# Logs
+gunicorn.log
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

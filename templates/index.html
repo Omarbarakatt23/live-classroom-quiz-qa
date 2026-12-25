@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Join a Classroom — ClassPulse Live{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center align-items-center py-4">
+  <div class="col-12 col-md-7 col-lg-5">
+    <div class="text-center mb-4">
+      <div class="hero-icon mx-auto mb-3">
+        <i class="bi bi-lightning-charge-fill"></i>
+      </div>
+      <h1 class="h2 fw-bold mb-1">Join a Live Session</h1>
+      <p class="text-muted mb-0">Enter the 6-character room code shown on your instructor's screen.</p>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4">
+      <div class="card-body p-4 p-md-5">
+        <form method="post" action="{{ url_for('join_room') }}" autocomplete="off">
+          <div class="mb-3">
+            <label for="room_code" class="form-label fw-semibold">Room Code</label>
+            <input
+              type="text"
+              class="form-control form-control-lg text-center room-code-input"
+              id="room_code"
+              name="room_code"
+              maxlength="6"
+              minlength="6"
+              pattern="[A-Za-z0-9]{6}"
+              placeholder="CLOUD1"
+              value="{{ prefill_code }}"
+              required
+              autofocus
+            >
+          </div>
+
+          <div class="mb-4">
+            <label for="display_name" class="form-label fw-semibold">Display Name</label>
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              id="display_name"
+              name="display_name"
+              maxlength="80"
+              placeholder="e.g. Alex Rivera"
+              required
+            >
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg w-100 fw-semibold rounded-3 mb-3">
+            <i class="bi bi-arrow-right-circle me-2"></i>Join Live Room
+          </button>
+        </form>
+
+        <div class="text-center pt-2 border-top">
+          <p class="small text-muted mb-2 mt-2">Running the session?</p>
+          <a href="{{ url_for('host_dashboard') }}" class="btn btn-outline-secondary w-100 rounded-3">
+            <i class="bi bi-easel2 me-2"></i>Host Dashboard
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const codeInput = document.getElementById("room_code");
+  if (codeInput) {
+    codeInput.addEventListener("input", () => {
+      codeInput.value = codeInput.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+    });
+  }
+</script>
+{% endblock %}
